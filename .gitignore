@@ -1,0 +1,23 @@
+# Environments
+ocr_env_clean/
+venv/
+env/
+.env
+.venv/
+
+# Python caching and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Ignore outputs/data if needed
+# data/
+# QA/output.txt
+# output.txt
